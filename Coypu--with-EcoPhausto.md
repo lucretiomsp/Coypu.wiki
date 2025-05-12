@@ -7,8 +7,9 @@ Metacello new
  onConflict: [ :ex | ex useIncoming ];
  onUpgrade: [ :ex | ex useIncoming ];
  load
-
+```
 Now you can clear your Playground and play a 16 bars performance
+
 ```Smalltalk
 EcoPhausto start.
 ep := EcoPhausto new.
