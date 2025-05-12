@@ -18,6 +18,7 @@ ep := EcoPhausto new.
 #rumba asRhythm to: #conga.
 '000F' hexBeat to: #ch.
 16 randomTrigs to: #snare.
+'42, -, 59, -, 67 , -, ' asDirtNotes to: #acid.
 
 
 p playFor: 16 bars
