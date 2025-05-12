@@ -33,6 +33,9 @@ Rhythm list inspect.
 "or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
 "sending the notes: message to a Sequence with a string of MIDI notes as an argument changes the notes of the Sequencer, which by default are all 60 (C3)."
 '1 , -/16 . 7 , -/9 , 12 , -/12, 18' asDirtIndex notes: '38 45 78 62  81' to: #speakspell.
+"Euclidean rhythms can be created by sending the euclidean message to an array, where the first element is the number of steps and the second is the number of pulses."
+"sending the index: message to a Sequence with a string of integers as an argument changes the samples indexex(if playing a TpSampler), which by default are all 1s" 
+#(5 16) euclidean index: ' 1 3 5 2'; to:  #bongo.
 
 "play the Performance"
 ep playFor: 64 bars.
