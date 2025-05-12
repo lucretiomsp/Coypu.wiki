@@ -37,6 +37,9 @@ ep playFor: 64 bars.
 "Euclidean rhythms can be created by sending the euclidean message to an array, where the first element is the number of steps and the second is the number of pulses."
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexex(if playing a TpSampler), which by default are all 1s" 
 #(5 16) euclidean index: ' 1 3 5 2'; to:  #bongo.
+"Trigs inside a Sequencer can be offset forward"
+#(5 16) euclidean offset: 1; to: #cowbell.
+"or backwards"
 "we can arpeggiate the notes of a Sequencer"
 #cumbiaClave asRhythm arpeggiate: '12-sus4 0-min'; to: #psg; level: '0.4'.
 
