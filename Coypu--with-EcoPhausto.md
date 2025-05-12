@@ -1,4 +1,4 @@
-If you want to install any additional audio client you can use [**Phausto**](https://github.com/lucretiomsp/phausto). Add Phausto to your Pharo image by copying and executing this script in your Pharo Playground
+If you want to install any additional audio client you can use [**Phausto**](https://github.com/lucretiomsp/phausto). Add Phausto to your Pharo image by copying and executing this script in your Pharo Playground. To evaluate Pharo code, just press **CMD+D** on MacOSX or **CTRL+D** on Windows and Linux
 
 ```Smalltalk
 Metacello new
@@ -8,7 +8,7 @@ Metacello new
  onUpgrade: [ :ex | ex useIncoming ];
  load
 ```
-Now you can clear your Playground and perform a 16-bar sequence. To clear the Playground, simply use backspace to remove any existing code. Once it’s cleared, you can start your performance.
+Now you can clear your Playground and perform a 16-bar sequence. To clear the Playground, simply use backspace to remove any existing code. Once it’s cleared, you can start your performance. Evaluate these lines of code one by one
 
 If Pharo’s syntax fits on a postcard, Coypu’s fits on a business card.
 ```Smalltalk
@@ -18,9 +18,9 @@ EcoPhausto start.
 "create a new instance of EcoPhausto"
 ep := EcoPhausto new.
 
-"Sequencers can be created by sending the asSeq message to an array of 1 and 0"
+"Sequencers can be created by sending the asSeq message to an array of 1s and 0s"
  #(1 0 0 1 0 0 0 0) asSeq to: #kick
-"or by sending the asRhythm message to a valid rhythm preceeded by an hash (that's a Pharo symbol btw)"
+"alternatively, send the asRhythm message to a valid rhythm preceded by a hash (a Pharo symbol, by the way)."
 #rumba asRhythm to: #conga.
 "if you want to know which rhythm are available, just evaluate"
 Rhythm list inspect.
