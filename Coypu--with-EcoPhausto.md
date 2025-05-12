@@ -1,3 +1,4 @@
+```Smalltalk
 EcoPhausto start.
 ep := EcoPhausto new.
 
@@ -7,3 +8,4 @@ ep := EcoPhausto new.
 
 
 p playFor: 16 bars
+```
