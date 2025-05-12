@@ -8,8 +8,9 @@ Metacello new
  onUpgrade: [ :ex | ex useIncoming ];
  load
 ```
-Now you can clear your Playground and play a 16 bars performance
+Now you can clear your Playground and perform a 16-bar sequence. To clear the Playground, simply use backspace to remove any existing code. Once it’s cleared, you can start your performance.
 
+If Pharo’s syntax fits on a postcard, Coypu’s fits on a business card.
 ```Smalltalk
 "Start EcoPhausto, you should hear all its sound playing together".
 EcoPhausto start.
@@ -21,6 +22,8 @@ ep := EcoPhausto new.
  #(1 0 0 1 0 0 0 0) asSeq to: #kick
 "or by sending the asRhythm message to a valid rhythm preceeded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
+"if you want to know which rhythm are available, just evaluate"
+Rhythm list inspect.
 "or sending the hexBeat message to a string containing only hexadecimal characters"
 '0202' hexBeat to: #snare.
 "you can creater randomTrigs - and then cascade a string to change the level of the sound"
