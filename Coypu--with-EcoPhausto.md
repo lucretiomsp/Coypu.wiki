@@ -11,15 +11,27 @@ Metacello new
 Now you can clear your Playground and play a 16 bars performance
 
 ```Smalltalk
+"Start EcoPhausto, you should hear all its sound playing together".
 EcoPhausto start.
+
+"create a new instance of EcoPhausto"
 ep := EcoPhausto new.
 
-#(1 0 0 0) asSeq to: #kick
+"Sequencers can be created by sending the asSeq message to an array of 1 and 0"
+ #(1 0 0 1 0 0 0 0) asSeq to: #kick
+"or by sending the asRhythm message to a valid rhythm preceeded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
-'000F' hexBeat to: #ch.
-16 randomTrigs to: #snare.
-'42, -, 59, -, 67 , -, ' asDirtNotes to: #acid.
+"or sending the hexBeat message to a string containing only hexadecimal characters"
+'0202' hexBeat to: #snare.
+"you can creater randomTrigs - and then cascade a string to change the level of the sound"
+16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
+"or you can create Seqeuncers by sending the asDirtNotes message to a string"
+'-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid.
 
-
-p playFor: 16 bars
+"play the Performance"
+ep playFor: 64 bars.
+"change the bpm"
+ep bpm: 96.
+"stop the performance"
+ep stop.
 ```
