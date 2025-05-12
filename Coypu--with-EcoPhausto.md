@@ -30,6 +30,9 @@ Rhythm list inspect.
 16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
 "or you can create Seqeuncers by sending the asDirtNotes message to a string"
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid.
+"or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
+"sending the notes: message to a Sequence with a string of MIDI notes as an argument changes the notes of the Sequencer, which by default are all 60 (C3)."
+'1 , -/16 . 7 , -/9 , 12 , -/12, 18' asDirtIndex notes: '38 45 78 62  81' to: #speakspell.
 
 "play the Performance"
 ep playFor: 64 bars.
