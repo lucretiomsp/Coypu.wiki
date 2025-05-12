@@ -14,9 +14,9 @@ Now you can clear your Playground and play a 16 bars performance
 EcoPhausto start.
 ep := EcoPhausto new.
 
-#(1 0 0 0) to: #kick
-#rumba to: #conga.
-'000F' to: #ch.
+#(1 0 0 0) asSeq to: #kick
+#rumba asRhythm to: #conga.
+'000F' hexBeat to: #ch.
 
 
 p playFor: 16 bars
