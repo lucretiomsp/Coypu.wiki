@@ -17,6 +17,7 @@ ep := EcoPhausto new.
 #(1 0 0 0) asSeq to: #kick
 #rumba asRhythm to: #conga.
 '000F' hexBeat to: #ch.
+16 randomTrigs to: #snare.
 
 
 p playFor: 16 bars
