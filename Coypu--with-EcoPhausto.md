@@ -22,7 +22,7 @@ ep := EcoPhausto new.
 ep playFor: 64 bars. 
 "it is empty now but we will add isequencers to it in the following lines"
 "Sequencers can be created by sending the asSeq message to an array of 1 and 0"
- #(1 0 0 1 0 0 0 0) asSeq to: #kick
+ #(1 0 0 1 0 0 0 0) asSeq to: #kick.
 "or by sending the asRhythm message to a valid rhythm preceeded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
 "or sending the hexBeat message to a string containing only hexadecimal characters"
