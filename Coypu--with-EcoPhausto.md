@@ -18,16 +18,20 @@ ep playFor: 64 bars.
 #rumba asRhythm to: #conga.
 "but if you want to type lessm losing iconicity of your code, just send the message to: to a valid rhythm"
 "or sending the hexBeat message to a string containing only hexadecimal characters"
-'0202' hexBeat to: #snare.
-"you can creater randomTrigs - and then cascade a string to change the level of the sound"
+'020F' hexBeat to: #snare.
+"sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
+16 quavers index: '0 1 2 3 ' to: #bleep.
+"you can create randomTrigs - and then cascade a string to change the level of the sound"
 16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
+"or randomTrigs with a probability"
+(16 randomTrigsWithProbability: 65) to: #ch.
 "or you can create Seqeuncers by sending the asDirtNotes message to a string"
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid; envMod: '0.8 0.2 0.3'.
 "or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
 "sending the notes: message to a Sequence with a string of MIDI notes as an argument changes the notes of the Sequencer, which by default are all 60 (C3)."
 '1 , -/16 . 7 , -/9 , 12 , -/12, 18' asDirtIndex notes: '38 45 78 62  81' to: #speakspell.
 "Euclidean rhythms can be created by sending the euclidean message to an array, where the first element is the number of steps and the second is the number of pulses."
-"sending the index: message to a Sequence with a string of integers as an argument changes the samples indexex(if playing a TpSampler), which by default are all 1s" 
+
 #(5 16) euclidean index: ' 1 3 5 2'; to:  #bongo.
 "Trigs inside a Sequencer can be offset forward"
 #(5 16) euclidean offset: 1; to: #cowbell.
