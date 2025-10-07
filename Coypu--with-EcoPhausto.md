@@ -1,14 +1,5 @@
-If you want to install any additional audio client you can use [**Phausto**](https://github.com/lucretiomsp/phausto). Add Phausto to your Pharo image by copying and executing this script in your Pharo Playground. To evaluate Pharo code, just press **CMD+D** on MacOSX or **CTRL+D** on Windows and Linux
-
-```Smalltalk
-Metacello new
- baseline: 'CoypuIDE';
- repository: 'github://pharo-graphics/CoypuIDE/';
- onConflict: [ :ex | ex useIncoming ];
- onUpgrade: [ :ex | ex useIncoming ];
- load
-```
-Now you can clear your Playground and perform a 16-bar sequence. To clear the Playground, simply use backspace to remove any existing code. Once it’s cleared, you can start your performance. Evaluate these lines of code one by one
+Open a Pharo Playground with **CMD+P** on MaxOSX or **CTRL+P** on Linux. A Playground is the place where you can play with your code. To evaluate Pharo code, just press **CMD+D** on MacOSX or **CTRL+D** on Windows and Linux.
+To start your performance. Evaluate these lines of code one by one
 
 If Pharo’s syntax fits on a postcard, Coypu’s fits on a business card.
 ```Smalltalk
