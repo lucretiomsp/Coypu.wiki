@@ -9,6 +9,9 @@ EcoPhausto start.
 "create a new instance of EcoPhausto"
 ep := EcoPhausto new.
 
+"you can see all the EcoPhausto instruments in a Transcript"
+EcoPhausto listOfInstruments. 
+
 "play the Performance"
 ep playFor: 64 bars. 
 "it is empty now but we will add a sequencer to it in the following lines"
