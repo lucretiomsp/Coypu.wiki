@@ -21,6 +21,10 @@ ep playFor: 64 bars.
 '020F' hexBeat to: #snare.
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
 16 quavers index: '0 1 2 3 ' to: #bleep.
+"we can mute sequencers"
+ep mute: #(#kick #snare).
+"and unmute them"
+ep unmute: #(#kick #snare).
 "you can create randomTrigs - and then cascade a string to change the level of the sound"
 16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
 "or randomTrigs with a probability"
@@ -36,9 +40,15 @@ ep playFor: 64 bars.
 "Trigs inside a Sequencer can be offset forward"
 #(5 16) euclidean offset: 1; to: #cowbell.
 "or backwards"
+
+
 "we can arpeggiate the notes of a Sequencer"
 #cumbiaClave asRhythm arpeggiate: '12-sus4 0-min'; to: #psg; level: '0.4'.
 
+"sequencers can be soloed"
+ep solo: #(#snare #cowbell).
+"and unsoloed - that takes the performance back to the status between the solo"
+ep unsolo: #(#snare #cowbell).
 
 "change the bpm"
 ep bpm: 96.
