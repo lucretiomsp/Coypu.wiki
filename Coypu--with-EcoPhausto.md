@@ -11,11 +11,12 @@ ep := EcoPhausto new.
 
 "play the Performance"
 ep playFor: 64 bars. 
-"it is empty now but we will add isequencers to it in the following lines"
+"it is empty now but we will add a sequencer to it in the following lines"
 "Sequencers can be created by sending the asSeq message to an array of 1 and 0"
  #(1 0 0 1 0 0 0 0) asSeq to: #kick.
-"or by sending the asRhythm message to a valid rhythm preceeded by an hash (that's a Pharo symbol btw)"
+"or by sending the asRhythm message to a valid rhythm preceded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
+"but if you want to type lessm losing iconicity of your code, just send the message to: to a valid rhythm"
 "or sending the hexBeat message to a string containing only hexadecimal characters"
 '0202' hexBeat to: #snare.
 "you can creater randomTrigs - and then cascade a string to change the level of the sound"
