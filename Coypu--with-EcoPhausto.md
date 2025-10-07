@@ -16,7 +16,7 @@ ep playFor: 64 bars.
  #(1 0 0 1 0 0 0 0) asSeq to: #kick.
 "or by sending the asRhythm message to a valid rhythm preceded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
-"but if you want to type lessm losing iconicity of your code, just send the message to: to a valid rhythm"
+"but if you want to type less (losing iconicity), just send the message to: to a valid rhythm"
 "or sending the hexBeat message to a string containing only hexadecimal characters"
 '020F' hexBeat to: #snare.
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
