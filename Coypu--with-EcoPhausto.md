@@ -19,7 +19,10 @@ ep playFor: 64 bars.
  #(1 0 0 1 0 0 0 0) asSeq to: #kick.
 "or by sending the asRhythm message to a valid rhythm preceded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
+“CMD+i (Mac) or CTRL+I (Win/Linux) on the next line to open an Inspector on the list of available rhythm”
+Rhythm list.
 "but if you want to type less (losing iconicity), just send the message to: to a valid rhythm"
+#plena to: #conga.
 "or sending the hexBeat message to a string containing only hexadecimal characters"
 '020F' hexBeat to: #snare.
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
@@ -32,7 +35,7 @@ ep unmute: #(#kick #snare).
 16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
 "or randomTrigs with a probability"
 (16 randomTrigsWithProbability: 65) to: #ch.
-"or you can create Seqeuncers by sending the asDirtNotes message to a string"
+"or you can create Sequencers by sending the asDirtNotes message to a string"
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid; envMod: '0.8 0.2 0.3'.
 "or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
 "sending the notes: message to a Sequence with a string of MIDI notes as an argument changes the notes of the Sequencer, which by default are all 60 (C3)."
