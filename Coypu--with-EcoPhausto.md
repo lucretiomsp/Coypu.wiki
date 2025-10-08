@@ -19,7 +19,7 @@ ep playFor: 64 bars.
  #(1 0 0 1 0 0 0 0) asSeq to: #kick.
 "or by sending the asRhythm message to a valid rhythm preceded by an hash (that's a Pharo symbol btw)"
 #rumba asRhythm to: #conga.
-“CMD+i (Mac) or CTRL+I (Win/Linux) on the next line to open an Inspector on the list of available rhythm”
+"CMD+i (Mac) or CTRL+I (Win/Linux) on the next line to open an Inspector on the list of available rhythm"
 Rhythm list.
 "but if you want to type less (losing iconicity), just send the message to: to a valid rhythm"
 #plena to: #conga.
