@@ -27,6 +27,8 @@ Rhythm list.
 '020F' hexBeat to: #snare.
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
 16 quavers index: '0 1 2 3 ' to: #bleep.
+"sequencers can be joined with a comma - binary operator for joining collections in Pharo"
+16 quavers , 16 semiquavers to: #oh.
 "we can mute sequencers"
 ep mute: #(#kick #snare).
 "and unmute them"
