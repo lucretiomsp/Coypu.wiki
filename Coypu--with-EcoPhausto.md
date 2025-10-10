@@ -52,6 +52,8 @@ ep unmute: #(#kick #snare).
 
 "we can arpeggiate the notes of a Sequencer"
 #cumbiaClave asRhythm arpeggiate: '12-sus4 0-min'; to: #psg; level: '0.4'.
+"or we can random walk through a scale over an octave span from a root note"
+64 randomTrigs notes: (32 randomWalksOn: Scale sakura octaves: 2 root: 48) to: #psg.
 
 "sequencers can be soloed"
 ep solo: #(#snare #cowbell).
