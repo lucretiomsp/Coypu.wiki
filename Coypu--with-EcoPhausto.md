@@ -78,6 +78,12 @@ ep restore.
 "we can loop a certain amount of steps"
 p loop: 5.
 
+"unloop"
+p unloop.
+
+"set all the Seqeuncers to the same rhythm"
+p rhythm: '1312' hexBeat.
+
 "stop the performance"
 ep stop.
 
