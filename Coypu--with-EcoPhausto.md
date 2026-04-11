@@ -37,6 +37,8 @@ ep unmute: #(#kick #snare).
 16 randomTrigs to: #ch; level: '0.8 0.4 0.3'.
 "or randomTrigs with a probability"
 (16 randomTrigsWithProbability: 65) to: #ch.
+"different samples inside the same folder can be played"
+#ch index: 7 asRisingArray .
 "or you can create Sequencers by sending the asDirtNotes message to a string"
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid; envMod: '0.8 0.2 0.3'.
 "or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
@@ -48,7 +50,8 @@ ep unmute: #(#kick #snare).
 "Trigs inside a Sequencer can be offset forward"
 #(5 16) euclidean offset: 1; to: #cowbell.
 "or backwards"
-
+"levels can be changed sending a message to the corresponding Performance key"
+#clap level: '0.3  0.1 0.4'.
 
 "we can arpeggiate the notes of a Sequencer"
 #cumbiaClave asRhythm arpeggiate: '12-sus4 0-min'; to: #psg; level: '0.4'.
@@ -60,8 +63,21 @@ ep solo: #(#psg #cowbell).
 "and unsoloed - that takes the performance back to the status between the solo"
 ep unsolo: #(#psg #cowbell).
 
-"change the bpm"
+"Performance can be temporary saved"
+ep temporarySave.
+
+"bpm can be changed"
 ep bpm: 96.
+
+"saved Performance can be restored"
+ep restore.
+
+"the same rhythm can be assigned to many Sequencers"
+#(#kick #ch #cowbell ) rhythm: #banda .
+
+"we can loop a certain amount of steps"
+p loop: 5.
+
 "stop the performance"
 ep stop.
 
