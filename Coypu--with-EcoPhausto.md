@@ -43,6 +43,8 @@ ep unmute: #(#kick #snare).
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid; envMod: '0.8 0.2 0.3'.
 "or a string with noteletters and octave number , using # for sharps and b for flats"
 'c4, a4, f4*3, eb4, g#2, c1/2' asDirtNotes to: #acid.
+"if octave number is missing, notes are considering from octave 4"
+'c, a , f , e ' asDirtNotes to: #acid.
 "or sending asDirtIndex if you want to play a different sample in the folder (if more than one available)"
 "sending the notes: message to a Sequence with a string of MIDI notes as an argument changes the notes of the Sequencer, which by default are all 60 (C3)."
 '1 , -/16 . 7 , -/9 , 12 , -/12, 18' asDirtIndex notes: '38 45 78 62  81' to: #speakspell.
