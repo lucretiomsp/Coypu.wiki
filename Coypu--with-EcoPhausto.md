@@ -39,6 +39,8 @@ ep unmute: #(#kick #snare).
 (16 randomTrigsWithProbability: 65) to: #ch.
 "different samples inside the same folder can be played"
 #ch index: 7 asRisingArray .
+"also you can play samples of different folders, from the same Performance track"
+'clap , snare ,  cowbell*2' asDirtSounds to: #mix ; notes: '60 38 72 56'.
 "or you can create Sequencers by sending the asDirtNotes message to a string containin MIDI note numbers"
 '-/8 , 38 , 56*2 , -/4 , 41 , 66' asDirtNotes to: #acid; envMod: '0.8 0.2 0.3'.
 "or a string with noteletters and octave number , using # for sharps and b for flats"
