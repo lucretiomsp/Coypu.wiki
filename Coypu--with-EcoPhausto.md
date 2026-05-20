@@ -83,13 +83,13 @@ ep restore.
 #(#kick #ch #cowbell ) rhythm: #banda .
 
 "we can loop a certain amount of steps"
-p loop: 5.
+ep loop: 5.
 
 "unloop"
-p unloop.
+ep unloop.
 
 "set all the Seqeuncers to the same rhythm"
-p rhythm: '1312' hexBeat.
+ep rhythm: '1312' hexBeat.
 
 "stop the performance"
 ep stop.
@@ -97,12 +97,16 @@ ep stop.
 ```
 
 ## UZU playback
-Coypu Performance can also be played in a cyclical fashion a là [UZU](https://uzu.lurk.org/t/uzu-language-directory/) language. Sequencer can be created with a simplified variant of MondoNotation. "While asDirtNotes is linear (1 step = 16th note); asMondoNotes is cyclic (whole string = 1 bar)"
+Coypu Performance can also be played in a cyclical fashion a là [UZU](https://uzu.lurk.org/t/uzu-language-directory/) language. Sequencer can be created with a simplified variant of MondoNotation. 
+While **asDirtNotes** is linear (1 step = 16th note); **asMondoNotes** is cyclic (whole string = 1 bar)".
+[] Linear playback advances one transport step per tick.
+[] Cyclic playback fits a whole pattern into one bar regardless of length.
+[] Mix them in the same Performance — each sequencer carries its own playback strategy.
 
 ```Smalltalk
 EcoPhausto start.
-p := EcoPhausto new.
-p  playCyclicFor: 96 bars.
+ep := EcoPhausto new.
+ep  playCyclicFor: 96 bars.
 
 '<c6 ~ d3 a2>*64' asMondoNotes to: #acid.
 
@@ -112,11 +116,11 @@ p  playCyclicFor: 96 bars.
 
 "but traditional Coypu method can be used also in the cyclic playback, sequencer length will be trimmed to 16 steps"
 16 upbeats to: #ride.
-p solo: #acid.
+ep solo: #acid.
 #downbeats asRhythm to: #kick.
 #(3 16) euclidean to: #rim.
 16 randomTrigs to: #blip; index: '1 2 3 '; notes: '40 51'.
-p mute: #blip.
+ep mute: #blip.
 
-p stop.
+ep stop.
 ```
