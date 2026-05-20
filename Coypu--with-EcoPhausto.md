@@ -107,7 +107,7 @@ p  playCyclicFor: 96 bars.
 '<c6 ~ d3 a2>*64' asMondoNotes to: #acid.
 
 '60*4 ~ 72*2' asMondoNotes to: #kick; index: '3 '.
-
+'<snare rim  blip cowbell>*8' asMondoSounds to: #mix.
 '<80 70 76 77>*8' asMondoNotes to: #clap; index: '3 7 8'.
 
 "but traditional Coypu method can be used also in the cyclic playback, sequencer length will be trimmed to 16 steps"
