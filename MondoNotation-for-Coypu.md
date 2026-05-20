@@ -1,4 +1,4 @@
-Coypu Performance can also be played in a cyclical fashion a là [UZU](https://uzu.lurk.org/t/uzu-language-directory/ language.
+Coypu Performance can also be played in a cyclical fashion a là [UZU](https://uzu.lurk.org/t/uzu-language-directory/) language.
 Sequencer can be created with a simplified variant of MondoNotation.
 
 ```Smalltalk
