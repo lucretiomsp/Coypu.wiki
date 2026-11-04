@@ -53,6 +53,9 @@ ep unmute: #(#kick #snare).
 '1 , -/16 . 7 , -/9 , 12 , -/12, 18' asDirtIndex notes: '38 45 78 62  81' to: #speakspell.
 "Euclidean rhythms can be created by sending the euclidean message to an array, where the first element is the number of steps and the second is the number of pulses."
 
+"a rumba that climbs for four bars"
+#rumba asRhythm notes: 38; progression: #(0 2 3 4); to: #tpReese.
+
 #(5 16) euclidean index: ' 1 3 5 2'; to:  #bongo.
 "Trigs inside a Sequencer can be offset forward"
 #(5 16) euclidean offset: 1; to: #cowbell.
