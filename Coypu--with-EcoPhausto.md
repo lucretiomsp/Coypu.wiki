@@ -34,6 +34,7 @@ Rhythm list.
 #blip mutate: 98.
 "the same messages can be sent to Sequncers too"
 #plena asRhythm  to: #conga; mutate: 56 density: 89.
+"mutate: keeps the Sequencer original density"
 #plena asRhythm  to: #conga; mutate: 99.
 #plena asRhythm  to: #conga; mutate: 21.
 "sequencers can be joined with a comma - binary operator for joining collections in Pharo"
