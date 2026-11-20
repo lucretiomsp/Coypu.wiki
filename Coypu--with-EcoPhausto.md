@@ -28,6 +28,14 @@ Rhythm list.
 '020F' hexBeat to: #snare.
 "sending the index: message to a Sequence with a string of integers as an argument changes the samples indexes(if playing a TpSampler), which by default are all 0s" 
 16 quavers index: '0 1 2 3 ' to: #blip.
+"reroll each step with probability aPercentage (0-100) into a trig with probability aDensity (0-100). 
+#blip mutate: 76 density: 14.
+"or with a randomsih density"
+#blip mutate: 98.
+"the same messages can be sent to Sequncers too"
+#plena asRhythm  to: #conga; mutate: 56 density: 89.
+#plena asRhythm  to: #conga; mutate: 99.
+#plena asRhythm  to: #conga; mutate: 21.
 "sequencers can be joined with a comma - binary operator for joining collections in Pharo"
 16 quavers , 16 semiquavers to: #oh.
 "we can mute sequencers"
